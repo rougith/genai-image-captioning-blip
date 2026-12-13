@@ -79,7 +79,8 @@ demo.launch(share=True, server_port=int(os.environ['PORT1']))
 ```
 
 ### OUTPUT:
-<img width="958" height="432" alt="{46CD673E-96DA-4536-B59F-AFBFAD6A344E}" src="https://github.com/user-attachments/assets/1ac20470-2f72-4950-b438-809e146f88ef" />
+<img width="1025" height="420" alt="{0A20BDFA-CD4A-4339-9A97-820A57B8B6EA}" src="https://github.com/user-attachments/assets/3ecf11e9-40aa-483d-ad85-ed55d1ebe3f0" />
+
 
 ### RESULT:
 The Image Captioning application successfully generates an accurate text description for the uploaded image and displays the generated caption through the Gradio interface.
